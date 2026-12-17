@@ -395,7 +395,11 @@ class Activity(metaclass=PoolMeta):
     def sync_project_contacts(cls, activities):
         pool = Pool()
         Work = pool.get('project.work')
-        WorkParty = pool.get('project.work-party.party')
+        try:
+            WorkParty = pool.get('project.work-party.party')
+        except KeyError:
+            # Project contacts are provided by the optional project_contact.
+            return
         to_save = []
         for activity in activities:
             if isinstance(activity.resource, Work):
