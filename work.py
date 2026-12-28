@@ -228,6 +228,7 @@ class Project(metaclass=PoolMeta):
             <html>
             <head>
             <meta charset="utf-8">
+            <meta name="color-scheme" content="light dark">
             <style>
             .dots {
               background-color: lightgray;
@@ -235,6 +236,12 @@ class Project(metaclass=PoolMeta):
               padding: 3px;
               border-radius: 6px;
               white-space: nowrap;
+            }
+            @media (prefers-color-scheme: dark) {
+              body { background-color: #202020; color: #e8f1ee; }
+              td span { color: #a6b8b2 !important; }
+              a { color: #80bff2; }
+              .dots { background-color: #414141; }
             }
             </style>
             <script>
