@@ -299,3 +299,48 @@ msgstr "Cancel·la"
 msgctxt "wizard_button:activity.create_resource,start,open_task:"
 msgid "Next"
 msgstr "Següent"
+
+msgctxt "field:project.configuration,email_activity_employee:"
+msgid "E-mail Activity Employee"
+msgstr "Empleat de l'activitat de correu electrònic"
+
+msgctxt "field:project.configuration,email_activity_mailbox:"
+msgid "E-mail Activity Mailbox"
+msgstr "Bústia d'activitat del correu electrònic"
+
+msgctxt "field:project.configuration,email_activity_type:"
+msgid "E-mail Activity Type"
+msgstr "Tipus d'activitat del correu electrònic"
+
+msgctxt "field:project.configuration,synchronize_activity_time:"
+msgid "Synchronize Activity Time"
+msgstr "Sincronitza el temps d'activitat"
+
+msgctxt ""
+"field:project.configuration.activity_employee,email_activity_employee:"
+msgid "Activity Employee"
+msgstr "Empleat de l'activitat"
+
+msgctxt "help:project.configuration,email_activity_employee:"
+msgid ""
+"Defaultemployee for activities created from incoming e-mails if sender "
+"e-mail does not correspond to any employee"
+msgstr ""
+"Empleat per defecte per a activitats creades a partir de correus electrònics"
+" entrants si el correu electrònic del remitent no correspon a cap empleat"
+
+msgctxt "model:activity.activity-timesheet.line,string:"
+msgid "Activity - Timesheet Line"
+msgstr "Activitat - Línia del full d'hores"
+
+msgctxt "model:activity.create_resource.start,string:"
+msgid "Activity Create Resource Start"
+msgstr "Inici de la creació d'un recurs d'activitat"
+
+msgctxt "model:project.configuration.activity_employee,string:"
+msgid "Project Configuration Activity Employee"
+msgstr "Empleat d'activitat de la configuració de projectes"
+
+msgctxt "model:project.reference,string:"
+msgid "Project Reference"
+msgstr "Referència del projecte"
