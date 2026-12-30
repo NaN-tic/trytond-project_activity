@@ -299,3 +299,49 @@ msgstr "Cancelar"
 msgctxt "wizard_button:activity.create_resource,start,open_task:"
 msgid "Next"
 msgstr "Próximo"
+
+msgctxt "field:project.configuration,email_activity_employee:"
+msgid "E-mail Activity Employee"
+msgstr "Empleado de la actividad de correo electrónico"
+
+msgctxt "field:project.configuration,email_activity_mailbox:"
+msgid "E-mail Activity Mailbox"
+msgstr "Buzón de actividad de correo electrónico"
+
+msgctxt "field:project.configuration,email_activity_type:"
+msgid "E-mail Activity Type"
+msgstr "Tipo de actividad de correo electrónico"
+
+msgctxt "field:project.configuration,synchronize_activity_time:"
+msgid "Synchronize Activity Time"
+msgstr "Sincronizar el tiempo de actividad"
+
+msgctxt ""
+"field:project.configuration.activity_employee,email_activity_employee:"
+msgid "Activity Employee"
+msgstr "Empleado de la actividad"
+
+msgctxt "help:project.configuration,email_activity_employee:"
+msgid ""
+"Defaultemployee for activities created from incoming e-mails if sender "
+"e-mail does not correspond to any employee"
+msgstr ""
+"Empleado predeterminado para actividades creadas a partir de correos "
+"electrónicos entrantes si el correo electrónico del remitente no corresponde"
+" a ningún empleado"
+
+msgctxt "model:activity.activity-timesheet.line,string:"
+msgid "Activity - Timesheet Line"
+msgstr "Actividad - Línea del parte de horas"
+
+msgctxt "model:activity.create_resource.start,string:"
+msgid "Activity Create Resource Start"
+msgstr "Inicio de la creación de un recurso de actividad"
+
+msgctxt "model:project.configuration.activity_employee,string:"
+msgid "Project Configuration Activity Employee"
+msgstr "Empleado de actividad de la configuración de proyectos"
+
+msgctxt "model:project.reference,string:"
+msgid "Project Reference"
+msgstr "Referencia del proyecto"
